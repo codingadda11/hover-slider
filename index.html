@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Img Slider</title>
+    <style>
+        body{
+            background-color: #000a1f;
+        }
+        .container{
+            margin: 100px 0 0 200px;
+            width: 75%;
+            height: 340px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+        .container img{
+            width: 10%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 2px solid rgba(255, 255, 255, 0.684);
+            transition: all ease-in-out 0.5s;
+        }
+        .container img:hover{
+            width: 25%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKLCtNnlO1JgqYJhmW4xQfNFc-JKV_5LaC_Q&s" alt="">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEStSgEHlcYJK4Pyadhc9KhyQs0XBdeXDGww&s" alt="">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTdPH8r2PvdcrfqdFxDnHm4_hsrXx30VG_cA&s" alt="">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7-NFsaQaZoZ8GObbN7KaGEqIkAlJTEZWUrQ&s" alt="">
+        <img src="https://i.pinimg.com/736x/bd/cc/1c/bdcc1c51828b8f9d9c12212b98257d56.jpg" alt="">
+    </div>
+</body>
+
+</html>

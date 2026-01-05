@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hover Image Slider - Mobile</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#000a1f;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* ===== MOBILE FRAME ===== */
+.mobile{
+  width:360px;
+  height:640px;
+  background:#020b2d;
+  border:2px solid rgba(255,255,255,0.4);
+  border-radius:22px;
+  padding:14px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  color:#fff;
+}
+
+/* ===== TOP TEXT ===== */
+.top-text{
+  text-align:center;
+  font-size:16px;
+  font-weight:600;
+  letter-spacing:0.5px;
+}
+
+/* ===== COMMON BOX ===== */
+.box{
+  border:2px solid rgba(255,255,255,0.3);
+  border-radius:14px;
+  padding:8px;
+  background:#01071a;
+}
+
+/* ===== PREVIEW ===== */
+.preview{
+  height:42%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.container{
+  width:100%;
+  height:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:6px;
+}
+
+/* 🔥 IMAGE SIZE INCREASED */
+.container img{
+  width:14%;              /* increased */
+  height:auto;
+  max-height:100%;
+  object-fit:contain;
+  border-radius:8px;
+  border:1.5px solid rgba(255,255,255,0.6);
+  transition:all 0.4s ease;
+}
+
+.container img:hover{
+  width:28%;              /* hover size */
+}
+
+/* ===== COMMENT STYLE TEXT ===== */
+.mid-text{
+  font-family:"Courier New", monospace;
+  /* font-size:12px; */
+  color:#ffffff;
+  text-align:center;
+   font-size:16px;
+  font-weight:600;
+  letter-spacing:0.5px;
+}
+
+/* ===== CODE BOX ===== */
+.code{
+  height:30%;
+  color:#7CFCB7;
+  font-family:"Courier New", monospace;
+  font-size:11px;
+  line-height:1.5;
+  overflow:auto;
+}
+
+.code pre{
+  white-space:pre-wrap;
+}
+</style>
+</head>
+
+<body>
+
+<div class="mobile">
+
+  <!-- TOP TEXT -->
+  <div class="top-text">
+    Hover Image Slider
+  </div>
+
+  <!-- PREVIEW BOX -->
+  <div class="box preview">
+    <div class="container">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKLCtNnlO1JgqYJhmW4xQfNFc-JKV_5LaC_Q&s">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEStSgEHlcYJK4Pyadhc9KhyQs0XBdeXDGww&s">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTdPH8r2PvdcrfqdFxDnHm4_hsrXx30VG_cA&s">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7-NFsaQaZoZ8GObbN7KaGEqIkAlJTEZWUrQ&s">
+      <img src="https://i.pinimg.com/736x/bd/cc/1c/bdcc1c51828b8f9d9c12212b98257d56.jpg">
+    </div>
+  </div>
+
+  <!-- COMMENT BETWEEN BOXES -->
+  <div class="mid-text">
+    Code Chahiye? Comment "SLIDER"
+  </div>
+
+  <!-- CODE BOX -->
+  <div class="box code">
+<pre>
+.container img{
+  width:14%;
+  transition:0.4s ease;
+}
+
+.container img:hover{
+  width:28%;
+}
+</pre>
+  </div>
+
+</div>
+
+</body>
+</html>
